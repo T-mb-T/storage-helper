@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "storage-helper",
+	"version": "${version}",
+	"name": "Storage helper",
+	"description": "Визуальный помощник для складов: зоны, ассортимент и подсветка нужного сундука.",
+	"authors": [
+		"T_mb_T"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/storage-helper/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.storagehelper.client.StorageHelperClient"
+		],
+		"modmenu": [
+			"com.storagehelper.client.integration.StorageHelperModMenu"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": ">=0.166.2+26.3"
+	},
+	"suggests": {
+		"modmenu": ">=21.0.3"
+	}
+}
