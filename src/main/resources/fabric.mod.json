@@ -8,8 +8,9 @@
 		"T_mb_T"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/T-mb-T/storage-helper",
+		"sources": "https://github.com/T-mb-T/storage-helper",
+		"issues": "https://github.com/T-mb-T/storage-helper/issues"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/storage-helper/icon.png",
